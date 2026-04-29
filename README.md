@@ -13,3 +13,8 @@ This project implements a demodulator for the Bell 103 modem protocol, specifica
 - **How it went:** The core logic of the detector was straightforward once the I/Q correlation concept was understood. Using NumPy significantly improved the processing speed compared to a standard loop.
 - **Challenges:** The primary hurdle was ensuring the bit order (LSB-first) was handled correctly to avoid "scrambled" output.
 - **Future Improvements:** Adding clock recovery or synchronization would make the modem more robust to timing drift or lead-in silence.
+
+## Install before running
+- pip install numpy
+- pip install numpy scipy
+  
